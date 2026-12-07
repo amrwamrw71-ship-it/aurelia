@@ -126,9 +126,16 @@
     const j = await (await fetch("server.json?t=" + Date.now(), { cache: "no-store" })).json();
     url = j.url || null;
     if (url) {
-      const ctrl = new AbortController(); setTimeout(() => ctrl.abort(), 6000);
-      const r = await fetch(url.replace(/\/$/, "") + "/api/version", { signal: ctrl.signal, cache: "no-store" });
-      if (!r.ok) url = null;
+      // The link can be slow to answer the first time: wait up to 15 s, and try twice.
+      let ok = false;
+      for (let i = 0; i < 2 && !ok; i++) {
+        try {
+          const ctrl = new AbortController(); setTimeout(() => ctrl.abort(), 15000);
+          const r = await fetch(url.replace(/\/$/, "") + "/api/version", { signal: ctrl.signal, cache: "no-store" });
+          ok = r.ok;
+        } catch (e) {}
+      }
+      if (!ok) url = null;
     }
   } catch (e) { url = null; }
   if (url) { dot.classList.add("on"); txt.textContent = "التطبيق شغّال الحين ✅"; }
