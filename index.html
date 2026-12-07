@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أوروليا — صحة ولياقة وجمال بالذكاء الاصطناعي</title>
+<meta name="description" content="أوروليا: مدرب لياقة يتكلم معك، برامج للقوام والعضلات والفك، طبيب تجميل وجلدية، وتحليل ملامح بالذكاء الاصطناعي. مجاني للبدء.">
+<meta name="theme-color" content="#0E1026">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta property="og:title" content="أوروليا — مدربك الذكي للصحة واللياقة والجمال">
+<meta property="og:description" content="برامج كاملة، مدرب مباشر بالكاميرا، طبيب تجميل، وتحليل ملامح. حمّل التطبيق مجاناً.">
+<meta property="og:image" content="assets/icon.png">
+<style>
+  :root{--bg:#0E1026;--s1:#15183A;--s2:#1C2048;--line:#262A57;--text:#F2F0FF;--muted:#A3A5C6;--violet:#A99BFF;--coral:#FF8A6B;--gold:#F3D48C;--ok:#9BE3B0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Tajawal","Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:5;background:rgba(14,16,38,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+  .brand img{width:34px;height:34px;border-radius:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 22px;border-radius:16px;font-weight:800;font-size:16px;border:0;cursor:pointer;transition:transform .15s,filter .15s}
+  .btn:active{transform:scale(.97)}
+  .primary{background:var(--coral);color:#1A0E08}
+  .gold{background:var(--gold);color:#241A05}
+  .ghost{background:var(--s2);color:var(--text);border:1px solid var(--line)}
+  .hero{padding:64px 0 40px;display:grid;gap:40px;grid-template-columns:1.1fr .9fr;align-items:center}
+  .hero h1{font-size:clamp(34px,5vw,56px);line-height:1.15;font-weight:900}
+  .hero h1 span{background:linear-gradient(90deg,var(--gold),var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--muted);font-size:18px;margin:18px 0 28px;max-width:34em}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .status{margin-top:14px;font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--muted)}
+  .dot.on{background:var(--ok);box-shadow:0 0 12px var(--ok)}
+  .phones{display:flex;gap:14px;justify-content:center}
+  .phones img{width:46%;max-width:220px;border-radius:26px;border:1px solid var(--line);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+  .phones img:nth-child(2){margin-top:46px}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:30px;font-weight:900;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .card{background:var(--s1);border:1px solid var(--line);border-radius:22px;padding:22px}
+  .card b{display:block;font-size:18px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15px}
+  .ico{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:22px;margin-bottom:12px;background:rgba(169,155,255,.14)}
+  .dl{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .dl .card{display:flex;flex-direction:column;gap:12px}
+  .steps{counter-reset:s;list-style:none;display:grid;gap:8px;color:var(--muted);font-size:15px}
+  .steps li{counter-increment:s;display:flex;gap:10px}
+  .steps li::before{content:counter(s);min-width:24px;height:24px;border-radius:8px;background:var(--s2);display:grid;place-items:center;font-size:13px;color:var(--text)}
+  .note{background:rgba(243,212,140,.1);border:1px solid rgba(243,212,140,.25);color:var(--gold);border-radius:16px;padding:14px 16px;font-size:14px}
+  footer{padding:36px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  @media (max-width:820px){.hero{grid-template-columns:1fr;padding-top:36px}.grid,.dl{grid-template-columns:1fr}.phones img{max-width:170px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#"><img src="assets/icon.png" alt="">أوروليا</a>
+  <a class="btn primary" style="height:42px;font-size:14px" href="#" data-open>افتح التطبيق</a>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>مدربك الذكي <span>للصحة واللياقة والجمال</span></h1>
+      <p>برامج كاملة للقوام والعضلات وإبراز الفك، مدرب يتكلم معك ويصحح حركتك بالكاميرا، طبيب تجميل وجلدية بخطة حسب ميزانيتك، وتحليل ملامح دقيق. كل هذا بالعربي وبلهجتك.</p>
+      <div class="ctas">
+        <a class="btn primary" href="#" data-open>ابدأ الحين مجاناً</a>
+        <a class="btn ghost" href="#download">حمّل التطبيق</a>
+      </div>
+      <div class="status"><span class="dot" id="dot"></span><span id="statusText">نتحقق من حالة التطبيق…</span></div>
+    </div>
+    <div class="phones">
+      <img src="assets/06-home-dark.jpg" alt="الشاشة الرئيسية">
+      <img src="assets/10-coach-chat-dark.jpg" alt="المدرب أورا">
+    </div>
+  </div>
+</main>
+
+<section><div class="wrap">
+  <h2>إيش يسوي لك أوروليا؟</h2>
+  <p class="sub">كل اللي تحتاجه عشان تتغير فعلاً، في تطبيق واحد.</p>
+  <div class="grid">
+    <div class="card"><div class="ico">🎯</div><b>برامج كاملة</b><p>القوام، العضلات، الحرق، إبراز الفك، والملامح. جدول أسبوع، أكل، عادات، ومنتجات حسب ميزانيتك.</p></div>
+    <div class="card"><div class="ico">🎥</div><b>مدرب مباشر</b><p>أورا يمشي معك خطوة بخطوة، يعد العدّات بالكاميرا ويصحح حركتك بالصوت. والفيديو ما يطلع من جوالك.</p></div>
+    <div class="card"><div class="ico">💎</div><b>طبيب تجميل وجلدية</b><p>بشرة، شعر، صلع، شيب، فك. روتين صبح وليل لكل ميزانية: غالية، متوسطة، أو من البيت.</p></div>
+    <div class="card"><div class="ico">🧠</div><b>تحليل الملامح</b><p>صوّر من ٣ زوايا: نقيس الفك والذقن والأنف والتناسق، ونعطيك برنامج تحسين واضح.</p></div>
+    <div class="card"><div class="ico">🍽️</div><b>تغذية ونوم وعقل</b><p>سعراتك وماءك ونومك ومزاجك، مع تذكيرات وتقارير أسبوعية.</p></div>
+    <div class="card"><div class="ico">👥</div><b>مجتمع وتحديات</b><p>تحديات وجوائز، صناع محتوى، قصص نجاح حقيقية، ورسائل خاصة مشفّرة.</p></div>
+  </div>
+</div></section>
+
+<section id="download"><div class="wrap">
+  <h2>حمّل التطبيق</h2>
+  <p class="sub">مجاني للبدء. التطبيق يلقى السيرفر لحاله.</p>
+  <div class="dl">
+    <div class="card">
+      <b>🤖 أندرويد</b>
+      <a class="btn gold" href="aurelia.apk" download>تحميل APK</a>
+      <ol class="steps"><li>حمّل الملف وافتحه.</li><li>لو طلب، اسمح بـ «تثبيت من مصادر غير معروفة».</li><li>افتح أوروليا وسجّل.</li></ol>
+    </div>
+    <div class="card">
+      <b>🍎 آيفون</b>
+      <a class="btn ghost" href="#" data-open>افتح في Safari</a>
+      <ol class="steps"><li>افتح الرابط في Safari.</li><li>اضغط زر المشاركة ⬆️.</li><li>اختر «إضافة إلى الشاشة الرئيسية».</li></ol>
+    </div>
+    <div class="card">
+      <b>💻 كمبيوتر</b>
+      <a class="btn ghost" href="#" data-open>افتح في المتصفح</a>
+      <ol class="steps"><li>يشتغل على Chrome و Edge و Safari.</li><li>من القائمة اختر «تثبيت التطبيق».</li></ol>
+    </div>
+  </div>
+  <p class="note" style="margin-top:16px">🔒 الخصوصية أولاً: صورك ورسائلك تنحفظ مشفّرة، والكاميرا والمايك ما يشتغلون إلا لما تضغط أنت. التحليلات إرشاد للتحسين الذاتي وليست تشخيصاً طبياً.</p>
+</div></section>
+
+<footer><div class="wrap">أوروليا © 2026 · من أوروليا ستوديو</div></footer>
+
+<script>
+// The live app address changes until we have a permanent server: it is read from server.json.
+(async function () {
+  const dot = document.getElementById("dot"), txt = document.getElementById("statusText");
+  let url = null;
+  try {
+    const j = await (await fetch("server.json?t=" + Date.now(), { cache: "no-store" })).json();
+    url = j.url || null;
+    if (url) {
+      const ctrl = new AbortController(); setTimeout(() => ctrl.abort(), 6000);
+      const r = await fetch(url.replace(/\/$/, "") + "/api/version", { signal: ctrl.signal, cache: "no-store" });
+      if (!r.ok) url = null;
+    }
+  } catch (e) { url = null; }
+  if (url) { dot.classList.add("on"); txt.textContent = "التطبيق شغّال الحين ✅"; }
+  else { txt.textContent = "التطبيق في صيانة الحين. جرّب بعد شوي."; }
+  document.querySelectorAll("[data-open]").forEach((a) => {
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      if (url) location.href = url.replace(/\/$/, "") + "/app";
+      else alert("التطبيق في صيانة الحين. جرّب بعد شوي 🙏");
+    });
+  });
+})();
+</script>
+</body>
+</html>
