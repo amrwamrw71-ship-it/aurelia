@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fapp\u002Flooks\u002Fresult\u002F[id]","\u002Fapp\u002Fprograms\u002F[id]","\u002Fapp\u002Fworkouts\u002Flibrary\u002F[slug]","\u002Fposters\u002F[id]","\u002Fposters\u002Flogo\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
